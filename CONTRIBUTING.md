@@ -1,4 +1,4 @@
-# Contributing to Migo Protocol
+# Contributing to chann-pay-migo-protocol
 
 Thanks for your interest in contributing to Migo — open source split payment infrastructure built on Stellar.
 
@@ -9,7 +9,7 @@ Migo is a **N:1 payment orchestration layer**: multiple people pay in different 
 ## Before you start
 
 1. Read the [README](./README.md) to understand how Migo works
-2. Browse the [open issues](https://github.com/migo-labs/migo-protocol/issues) — look for `good first issue` if you're new
+2. Browse the [open issues](https://github.com/chann-pay/chann-pay-migo-protocol/issues) — look for `good first issue` if you're new
 3. Comment on the issue you want to work on before starting — this avoids duplicate work
 
 ---
@@ -18,8 +18,8 @@ Migo is a **N:1 payment orchestration layer**: multiple people pay in different 
 
 ### 1. Fork and clone
 ```bash
-git clone https://github.com/YOUR_USERNAME/migo-protocol.git
-cd migo-protocol
+git clone https://github.com/YOUR_USERNAME/chann-pay-migo-protocol.git
+cd chann-pay-migo-protocol
 ```
 
 ### 2. Set up the project
@@ -61,7 +61,7 @@ git checkout -b fix/your-bug-name
 ## Project structure
 
 ```
-migo-protocol/
+chann-pay-migo-protocol/
 ├── api/                    # Express + TypeScript backend
 │   └── src/
 │       ├── controllers/    # HTTP layer
@@ -107,6 +107,6 @@ migo-protocol/
 
 ## Questions?
 
-Open a [GitHub Discussion](https://github.com/migo-labs/migo-protocol/discussions) or reach out on X: [@migopayments](https://x.com/migopayments)
+Open a [GitHub Discussion](https://github.com/chann-pay/chann-pay-migo-protocol/discussions) or reach out on X: [@migopayments](https://x.com/migopayments)
 
 Built with ☀️ in Latin America at ImpactaBootcamp 2026.
